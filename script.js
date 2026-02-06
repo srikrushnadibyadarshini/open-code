@@ -1,0 +1,1 @@
+alert("Four artists. One global name. Welcome to BLACKPINK.");
